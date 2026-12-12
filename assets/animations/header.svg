@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Hospital Analytics animated header</title><desc id="d">Dark navy healthcare analytics banner with moving teal and cyan waves.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081B2B"/><stop offset=".58" stop-color="#123B52"/><stop offset="1" stop-color="#0C6872"/></linearGradient>
+ <linearGradient id="w1"><stop stop-color="#42D6C5" stop-opacity=".58"/><stop offset="1" stop-color="#6AB8F2" stop-opacity=".28"/></linearGradient>
+ <linearGradient id="w2"><stop stop-color="#4A9CCB" stop-opacity=".48"/><stop offset="1" stop-color="#39C6B1" stop-opacity=".38"/></linearGradient>
+ <pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#D8F7F4" opacity=".2"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/><rect width="1200" height="300" rx="24" fill="url(#p)"/>
+<g fill="none" stroke="#BDEFEA" stroke-opacity=".22"><path d="M0 65 Q150 15 300 65 T600 65 T900 65 T1200 65"/><path d="M0 88 Q150 38 300 88 T600 88 T900 88 T1200 88"/></g>
+<path fill="url(#w1)"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 205 Q150 150 300 205 T600 205 T900 205 T1200 205 V300 H0Z;M0 205 Q150 260 300 205 T600 205 T900 205 T1200 205 V300 H0Z;M0 205 Q150 150 300 205 T600 205 T900 205 T1200 205 V300 H0Z"/></path>
+<path fill="url(#w2)"><animate attributeName="d" dur="12s" repeatCount="indefinite" values="M0 240 Q150 190 300 240 T600 240 T900 240 T1200 240 V300 H0Z;M0 240 Q150 290 300 240 T600 240 T900 240 T1200 240 V300 H0Z;M0 240 Q150 190 300 240 T600 240 T900 240 T1200 240 V300 H0Z"/></path>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#F4FFFF"><text x="72" y="95" font-size="17" letter-spacing="5" fill="#A8E9E2">HEALTHCARE • DATA • DECISIONS</text><text x="68" y="157" font-size="43" font-weight="700">HOSPITAL ANALYTICS</text><text x="72" y="188" font-size="18" fill="#D1E9F0">An interactive Tableau dashboard project</text></g>
+<g transform="translate(1040 125)" fill="none" stroke="#D8FFFA" stroke-width="5" stroke-linecap="round"><path d="M-38 0H38M0 -38V38"/><circle r="56" stroke-opacity=".28" stroke-width="1.5"/><circle r="68" stroke-opacity=".18" stroke-width="1.5"/></g>
+</svg>
