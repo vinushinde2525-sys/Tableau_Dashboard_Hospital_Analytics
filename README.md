@@ -56,7 +56,7 @@ The dataset's original publisher, licence, exact row count, and exact column cou
 
 <a id="project-workflow"></a>
 4. Project Workflow
-<img src="assets/visuals/project-workflow.svg" width="100%" alt="Hospital analytics project workflow">The project follows this analytics sequence:
+<img src="assets/visuals/pipeline.svg" width="100%" alt="Hospital analytics project workflow">The project follows this analytics sequence:
 1. Understand the questions — identify operational and financial areas to explore.
 2. Review the source data — inspect the Excel dataset and the fields used in the analysis.
 3. Prepare the data — review department labels, dates, and age categories.
@@ -166,7 +166,7 @@ Vinayak Shinde
 - GitHub
 - LinkedIn
 - Portfolio
-<div align="center"><img src="assets/animations/hospital-wave-footer.gif" width="100%" alt="Animated healthcare wave footer">From hospital records to clearer operational insights.
+<div align="center"><img src="assets/animations/footer-wave.svg" width="100%" alt="Animated healthcare wave footer">From hospital records to clearer operational insights.
 
 Built with Tableau · Documented with GitHub
 </div>
