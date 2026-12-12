@@ -1,242 +1,273 @@
-<div align="center"><img src="assets/animations/header.svg" width="100%" alt="Animated Hospital Analytics header with flowing teal and blue waves"/>Hospital Analytics: Tableau Dashboard Project
-Turning Healthcare Data into Actionable Insights
-<p>
-  <img src="https://img.shields.io/badge/Tableau-287F83?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-  <img src="https://img.shields.io/badge/Microsoft_Excel-173B4D?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
-  <img src="https://img.shields.io/badge/Data_Analytics-102A43?style=for-the-badge" alt="Data Analytics"/>
-  <img src="https://img.shields.io/badge/Data_Visualization-72B8C1?style=for-the-badge" alt="Data Visualization"/>
-</p>Project Workflow · Dashboard Gallery · Analysis · Explore Files
-</div>Table of Contents
-- Project Overview
-- Business Problem and Objectives
-- Dataset Overview
-- Project Development Journey
-- Data Preparation and Cleaning
-- Calculated Fields and KPIs
-- Dashboard Preview Gallery
-  - 01 · Executive Overview
-  - 02 · Patient & Clinical Insights
-  - 03 · Revenue & Financial Operations
-  - 04 · Patient Admission & Trends
-- Tableau Story
-- Business Value and Analytical Use Cases
-- Challenges and Learning Outcomes
-- Skills Demonstrated
-- Limitations and Future Enhancements
-- How to Explore the Project
-- Author
+<div align="center">
+
+<img src="assets/animations/header.svg" alt="Hospital Analytics: Turning Healthcare Data into Actionable Insights" width="100%">
+
+# Hospital Analytics: Tableau Dashboard Project
+
+**Turning Healthcare Data into Actionable Insights**
+
+![Tableau](https://img.shields.io/badge/Tableau-287F83?style=flat-square&logo=tableau&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-173B4D?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-102A43?style=flat-square)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-72B8C1?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-102A43?style=flat-square&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## Table of Contents
+
+1. [Project Overview](#overview)
+2. [Business Problem and Objectives](#problem)
+3. [Dataset Overview](#dataset)
+4. [Project Development Journey](#journey)
+5. [Data Preparation and Cleaning](#cleaning)
+6. [Calculated Fields and KPIs](#kpis)
+7. [Dashboard Preview Gallery](#gallery)
+   - [Dashboard 01: Executive Overview](#d01)
+   - [Dashboard 02: Patient & Clinical Insights](#d02)
+   - [Dashboard 03: Revenue & Financial Operations](#d03)
+   - [Dashboard 04: Patient Admission & Trends](#d04)
+8. [Tableau Story](#story)
+9. [Visual Assets](#visuals)
+10. [Business Value and Analytical Use Cases](#value)
+11. [Challenges and Learning Outcomes](#learning)
+12. [Skills Demonstrated](#skills)
+13. [Limitations and Future Enhancements](#limits)
+14. [How to Explore the Project](#explore)
+15. [Author](#author)
+
+---
+
 <a id="overview"></a>
-01 · Project Overview
-Hospital Analytics is an interactive Tableau project that explores hospital operations across patient volume, admissions, departments, length of stay, satisfaction, billing, and payment status.
+## Project Overview
 
-The project brings these themes together through four linked dashboards with a shared healthcare-inspired visual identity, KPI banner, navigation buttons, and interactive filters.
-At-a-glance dashboard KPIs
-Total Patients	Total Encounters	Total Revenue	Average Hospital Bill
-9,821	14,878	475.87M	31,914
+An interactive Tableau project that analyzes hospital operations across **patient volume, admissions, departments, length of stay, satisfaction, billing and payment status**. It consists of four linked dashboards with a shared visual identity (healthcare theme, KPI banner, navigation buttons and interactive filters).
 
+Headline figures shown on every dashboard:
 
-<sub>These are the figures displayed in the current dashboards. Currency and measurement units are not labelled in the dashboard; see <a href="#limits">Limitations</a>.</sub>
+| Total Patients | Total Encounters | Total Revenue | Average Hospital Bill |
+|:--:|:--:|:--:|:--:|
+| **9,821** | **14,878** | **475.87M** | **31,914** |
+
+> Currency and units are not labelled in the dashboards (see [Limitations](#limits)).
 
 <a id="problem"></a>
-02 · Business Problem and Objectives
-Hospital managers need to understand how many patients are being served, through which admission routes, in which departments, how long patients stay, what they are billed, and whether bills are being paid.
+## Business Problem and Objectives
 
-When these answers are spread across raw records, it can be difficult to identify patterns quickly. The dashboards bring related measures together so users can explore operational and financial questions in one place.
+Hospital managers need to know how many patients are being served, through which admission routes, in which departments, how long they stay, what they are billed, and whether bills are being paid. Spread across raw tables, these answers are hard to see. Dashboards make them quick to explore.
 
-Project objectives
-- Summarize hospital activity with headline KPIs.
-- Compare admission types, age groups, and departments.
+**Objectives**
+
+- Summarize overall hospital activity with headline KPIs.
+- Compare admission types, age groups and departments.
 - Examine length of stay and its variation across departments.
 - Explore billing and payment status by department.
-- Track monthly and yearly admission patterns across 2023–2025, as displayed in the dashboards.
+- Track monthly and yearly admission patterns (2023 to 2025 as shown on the dashboards).
+
 <a id="dataset"></a>
-03 · Dataset Overview
-The repository contains the Excel source file Healthcare_Hospital_Raw_Dataset.xlsx and the Tableau packaged workbook Hospital Performance & Healthcare Analytics Dashboard.twbx.
-Dataset detail	Current documented information
-Source file	Healthcare_Hospital_Raw_Dataset.xlsx
-Row / column count	Not confirmed in the current project documentation
-Time coverage	Admission years 2023, 2024, and 2025 appear in the dashboards
-Departments visible	Dermatology, Neurology, Cardiology, General Medicine, Gynaecology, Oncology, Ortho, Paediatrics, and Unknown
-Admission types	Elective, Emergency, Urgent
-Age groups	Under 18, 18–30, 31–45, 46–60, Above 60
-Measures visible	Patients, Encounters, Revenue, Hospital Bill, Length of Stay, Patient Satisfaction, Payment Status
+## Dataset Overview
 
+The project uses an Excel dataset. The raw file, workbook and README were not available when this document was written, so the details below are limited to what is visible in the dashboards.
 
-Data source and licence: The original dataset provenance and licence have not yet been confirmed. Do not treat the records as live hospital data.
+| Item | Status |
+|---|---|
+| Source of the data | **Not confirmed**: add source and licence |
+| Row / column count | **Not confirmed** |
+| Time coverage | Admission years 2023, 2024, 2025 appear in the dashboards |
+| Departments | Dermatology, Neurology, Cardiology, General Medicine, Gynaecology, Oncology, Ortho, Paediatrics (plus an `Unknown` value in the filter list) |
+| Admission types | Elective, Emergency, Urgent |
+| Age groups | Under 18, 18-30, 31-45, 46-60, Above 60 |
+| Measures visible | Patients, Encounters, Revenue, Hospital Bill, Length of Stay, Patient Satisfaction, Payment Status |
 
 <a id="journey"></a>
-04 · Project Development Journey
-<img src="assets/animations/pipeline.svg" width="100%" alt="Animated project workflow from Excel source through preparation, Tableau calculations, worksheets, dashboards and analysis"/>The project follows a practical analytics workflow: understand the business questions, review the dataset, prepare fields, develop views, and assemble the dashboards.
-Phase	Work performed / documented	Evidence status
-1. Business understanding	Defined operational and financial questions for hospital management.	Documented
-2. Dataset understanding	Reviewed fields and meanings represented in the dashboards.	Some fields inferred from dashboard views
-3. Preparation and cleaning	Reviewed department labels, date levels, and age bands.	Partly visible
-4. Calculated fields and KPIs	KPI values are displayed; formulas are not reproduced because the workbook calculations have not been independently documented here.	Values visible; formulas unverified
-5. Worksheet development	Built bar, stacked bar, area, line, dual-axis, heatmap, treemap, and scatter views.	Visible in dashboard documentation
-6. Dashboard assembly	Organized the analysis into four linked dashboards with shared KPI banner, filters, and navigation.	Visible
-7. Tableau Story	A separate Tableau Story is not confirmed in the current repository documentation.	To be confirmed
-8. Visual design	Used a light-blue healthcare background, teal/cyan palette, shared healthcare-themed header, and right-side filter panel.	Visible
+## Project Development Journey
 
+<div align="center"><img src="assets/animations/pipeline.svg" alt="Workflow: Excel dataset, data preparation, Tableau calculations, worksheets, dashboards, insights" width="100%"></div>
+
+| Phase | What happened | Evidence level |
+|---|---|---|
+| 1. Business understanding | Defined operational and financial questions for hospital management (see above). | Stated |
+| 2. Dataset understanding | Reviewed the Excel fields and their meaning. | Fields inferred from dashboards |
+| 3. Preparation and cleaning | See [next section](#cleaning). | Partly visible |
+| 4. Calculated fields and KPIs | See [KPI section](#kpis). | Partly visible |
+| 5. Worksheets | Bar, stacked bar, area, line, dual-axis, heatmap, treemap and scatter charts were chosen to match each question (comparison, composition, trend, distribution). | Visible |
+| 6. Dashboards | Four dashboards with KPI banner, filters and navigation buttons. | Visible |
+| 7. Tableau Story | See [Tableau Story](#story). | **Not confirmed** |
+| 8. Final design | Light-blue healthcare background, teal and cyan palette, serif typography, shared header with ECG/heart/stethoscope artwork, filter panel on the right. | Visible |
 
 <a id="cleaning"></a>
-05 · Data Preparation and Cleaning
-The following items are documented from the current dashboard views. They should not be interpreted as a complete audit of the source data.
-Area	Current observation
-Department values	Department labels are used consistently across views. Dashboard 03 includes an Unknown department filter value.
-Date handling	Admission dates are viewed by year, month, and month number in trend charts.
-Age bands	Patients are grouped into five age categories.
-Department spelling	The label “Nuerology” appears in the existing dashboard screenshots/documentation and should be corrected in the workbook if it is a spelling error.
-Data types, identifiers, validation	Not verifiable from the README and dashboard screenshots alone.
+## Data Preparation and Cleaning
 
+Only what can be seen in the dashboards is listed. Other steps should be added by the author.
+
+| Item | Observation |
+|---|---|
+| Department values | Department names are consistent across dashboards, and the filter in Dashboard 03 includes an `Unknown` category (unchecked there), which suggests missing departments were labelled rather than dropped. |
+| Date handling | Admission date is broken into year, month and month number for the trend views. |
+| Age bands | Patients are grouped into five age groups. |
+| Spelling | "Nuerology" appears on Dashboards 02 and 03 and is displayed that way in the screenshots. |
+| Data types, identifiers, validation | **Not verifiable. Author to confirm.** |
 
 <a id="kpis"></a>
-06 · Calculated Fields and KPIs
-The headline values below are visible in the dashboards. The exact Tableau formulas are intentionally not included because they have not been verified from the workbook calculations.
-KPI / field	Where it appears	Formula status
-Total Patients — 9,821	KPI banner on all dashboards	Not documented
-Total Encounters — 14,878	KPI banner on all dashboards	Not documented
-Total Revenue — 475.87M	KPI banner on all dashboards	Not documented
-Average Hospital Bill — 31,914	KPI banner; Dashboard 02 analysis	Not documented
-Average Length of Stay	Dashboards 02 and 04	Not documented
-Average Patient Satisfaction	Dashboard 02 scatter plot	Not documented
-Age Group	Dashboards 02 and 04	Grouping logic not documented
+## Calculated Fields and KPIs
 
+The workbook was not available, so **no Tableau formulas are reproduced here**. Formulas are never guessed.
+
+| KPI / field | Where it appears | Formula |
+|---|---|---|
+| Total Patients (9,821) | KPI banner, all dashboards | *To be added from workbook* |
+| Total Encounters (14,878) | KPI banner, all dashboards | *To be added* |
+| Total Revenue (475.87M) | KPI banner, all dashboards | *To be added* |
+| Average Hospital Bill (31,914) | KPI banner, scatter on Dashboard 02 | *To be added* |
+| Average Length of Stay | Dashboards 02 and 04 | *To be added* |
+| Average Patient Satisfaction | Dashboard 02 scatter | *To be added* |
+| Age Group | Dashboards 02 and 04 | *To be added* |
 
 <a id="gallery"></a>
-07 · Dashboard Preview Gallery
-The repository currently includes a consolidated dashboard image document: [dashboard-screenshots.pdf](dashboard-screenshots.pdf). Open it to inspect the dashboard screenshots.
-<div align="center"><a href="dashboard-screenshots.pdf">
-  <img src="assets/visuals/dashboard-layers.svg" width="92%" alt="Illustrative layered visualization representing the four-dashboard project"/>
-</a>
-[Open the dashboard screenshots PDF](dashboard-screenshots.pdf)
-</div>
-<sub>The animated preview below is a visual illustration of the dashboard layout and project theme. It is not a capture of Tableau, and it does not contain actual hospital records or measured values.</sub>
-<img src="assets/animations/dashboard-preview.gif" width="100%" alt="Illustrative animated dashboard preview"/>
+## Dashboard Preview Gallery
+
+Dashboards navigate between each other with on-dashboard buttons, and each has its own filters.
+
 <a id="d01"></a>
-01 · Executive Overview
-Hospital Performance at a Glance
+### Dashboard 01: Executive Overview
+*Hospital Performance at a Glance*
 
-Purpose: Provide a high-level summary of hospital activity and financial performance.
+> **Screenshot not yet added.** Save it as `assets/screenshots/01-executive-overview.png` and place the image tag below.
+>
+> <!-- <img src="assets/screenshots/01-executive-overview.png" alt="Dashboard 01: Executive Overview" width="100%"> -->
 
-Dashboard elements documented for this view:
-- Total Patients
-- Total Encounters
-- Total Revenue
-- Average Hospital Bill
-- Monthly Admissions
-- Admission Type Analysis
-Validation note: The Monthly Revenue vs Patient Encounters chart is documented under Dashboard 03 in the current dashboard description. Confirm its placement in Tableau before changing the dashboard contents in this README.
+Planned content (to be validated against the screenshot): Total Patients, Total Encounters, Total Revenue, Average Hospital Bill, Monthly Admissions, Admission Type Analysis and Monthly Revenue vs Patient Encounters. Note that a *Monthly Revenue vs Patient Encounter* chart currently appears on Dashboard 03.
+
+---
 
 <a id="d02"></a>
-02 · Patient & Clinical Insights
-Patient Demographics & Clinical Performance
-Visualization	What it shows	Question it supports
-Patient Age Group vs Admission Type	Stacked bars of encounters per age group, split by Elective / Emergency / Urgent	Which age groups use which admission routes?
-Average Length of Stay by Department	Horizontal bars: Oncology 7.184, Neurology 6.091, Ortho 5.217, Cardiology 5.164, General Medicine 3.825, Gynaecology 3.369, Paediatrics 2.797, Dermatology 1.408	Which departments have the longest average stays?
-Department Admission Mix Heatmap	Encounters by department and admission year (2023–2025); General Medicine is documented as rising from 880 to 1,213 to 1,438	How is activity distributed and changing by department?
-Department-wise Satisfaction vs Billing	Scatter plot of average hospital bill against average patient satisfaction (axis shown from 0 to 4)	Is there a visible relationship between billing and satisfaction?
+### Dashboard 02: Patient & Clinical Insights
+*Patient Demographics & Clinical Performance*
 
+<div align="center">
+<img src="assets/screenshots/02-patient-clinical-insights.png" alt="Dashboard 02: Patient and Clinical Insights, with age group vs admission type, average length of stay by department, department admission mix heatmap and satisfaction vs billing scatter" width="100%">
+<br><sub><b>Figure 1.</b> Patient and Clinical Insights dashboard</sub>
+</div>
 
-Filters documented: Admission Type, Total Encounters, Age Group, Departments.
+| Visualization | What it shows | Question it supports |
+|---|---|---|
+| Patient Age Group vs Admission Type | Stacked bars of encounters per age group, split by Elective / Emergency / Urgent | Which age groups use which admission routes? |
+| Average Length of Stay by Department | Horizontal bars, highest to lowest: Oncology 7.184, Neurology 6.091, Ortho 5.217, Cardiology 5.164, General Medicine 3.825, Gynaecology 3.369, Paediatrics 2.797, Dermatology 1.408 (unit not labelled) | Which departments keep patients longest? |
+| Department Admission Mix Heatmap | Encounters by department and admission year (2023 to 2025); General Medicine is darkest, rising from 880 to 1,213 to 1,438 | How is activity distributed and changing by department? |
+| Department-wise Satisfaction vs Billing | Scatter of average hospital bill against average patient satisfaction (axis 0 to 4) | Is there any visible relation between billing and satisfaction? |
 
-<sub>Length-of-stay units are not labelled in the dashboard documentation.</sub>
+Filters: Admission Type, Total Encounters, Age Group, Departments.
+
+---
 
 <a id="d03"></a>
-03 · Revenue & Financial Operations
-Financial Performance & Department Billing
-Visualization	What it shows	Question it supports
-Department-wise Hospital Encounters	Department bars; visible labels include General Medicine 3,530, Ortho 2,158, Neurology 1,513, Oncology 1,326	Which departments carry the most encounter volume?
-Monthly Revenue vs Patient Encounter	Revenue columns and encounters line on a second axis, by month	Does revenue move with encounter volume?
-Department-wise Revenue Contribution	Treemap showing revenue contribution by department	Which departments contribute the most revenue?
-Hospital Payment Analysis Status	Stacked bars of encounters per department, split by payment status	How are encounters distributed across payment statuses?
+### Dashboard 03: Revenue & Financial Operations
+*Financial Performance & Department Billing*
 
+<div align="center">
+<img src="assets/screenshots/03-revenue-financial-operations.png" alt="Dashboard 03: Revenue and Financial Operations, with department encounters, monthly revenue vs encounters, revenue contribution treemap and payment status chart" width="100%">
+<br><sub><b>Figure 2.</b> Revenue and Financial Operations dashboard</sub>
+</div>
 
-Filters documented: Departments (including Unknown) and a Total Revenue colour scale shown from 8.97M to 111M.
+| Visualization | What it shows | Question it supports |
+|---|---|---|
+| Department-wise Hospital Encounters | Bars per department; labelled values include General Medicine 3,530, Ortho 2,158, Neurology 1,513, Oncology 1,326 | Which departments carry the most volume? |
+| Monthly Revenue vs Patient Encounter | Revenue columns with an encounters line on a second axis, by month of year | Does revenue move with patient volume? |
+| Department-wise Revenue Contribution | Treemap of revenue share per department | Which departments contribute most revenue? |
+| Hospital Payment Analysis Status | Stacked bars of encounters per department, split by status (status legend is not visible in the screenshot) | How are encounters distributed across payment statuses? |
+
+Filters: Departments (including `Unknown`) and a Total Revenue colour scale from 8.97M to 111M.
+
+---
 
 <a id="d04"></a>
-04 · Patient Admission & Trends
-Monthly Admissions · Seasonal Patterns · Patient Flow
-Visualization	What it shows	Question it supports
-Monthly Admission Volume Trend	Stacked area chart of encounters by month and admission type	Is monthly volume stable, rising, or seasonal?
-Monthly Admission Trends by Year & Admission Type	Year-based area views for 2023, 2024, and 2025	How do patterns differ year to year?
-Monthly Patient Encounters vs Average Length of Stay	Two lines over month number (1–12) using dual axes	Do busier months coincide with longer stays?
+### Dashboard 04: Patient Admission & Trends
+*Monthly Admissions | Seasonal Patterns | Patient Flow*
 
+<div align="center">
+<img src="assets/screenshots/04-patient-admission-trends.png" alt="Dashboard 04: Patient Admission and Trends, with monthly admission volume area chart, trends by year and admission type, and monthly encounters vs average length of stay" width="100%">
+<br><sub><b>Figure 3.</b> Patient Admission and Trends dashboard</sub>
+</div>
 
-Filters documented: Admission Type, Month of Admission, Age Group.
+| Visualization | What it shows | Question it supports |
+|---|---|---|
+| Monthly Admission Volume Trend | Stacked area of encounters by month, split by admission type | Is monthly volume stable, rising or seasonal? |
+| Monthly Admission Trends by Year & Admission Type | Small-multiple area charts for 2023, 2024, 2025 | How do patterns differ year to year? |
+| Monthly Patient Encounters vs Average Length of Stay | Two lines over month number (1 to 12) on dual axes | Do busier months coincide with longer stays? |
+
+Filters: Admission Type, Month of Admission, Age Group.
 
 <a id="story"></a>
-08 · Tableau Story
-A separate Tableau Story is not confirmed in the current repository documentation. The four dashboards are documented as being connected through on-dashboard navigation buttons.
+## Tableau Story
 
-If a Tableau Story is included in a later workbook version, add its story-point sequence and screenshots here.
+**Not confirmed.** No Story screenshot or workbook was available. The dashboards are connected by navigation buttons, which is visible in the screenshots. If a Tableau Story exists, add its caption sequence and a link here.
+
+<a id="visuals"></a>
+## Visual Assets
+
+<div align="center">
+<img src="assets/visuals/dashboard-layers.svg" alt="Isometric layer diagram of the four dashboards" width="80%">
+<br><sub>Conceptual illustration of the four-dashboard structure. It contains no hospital data.</sub>
+</div>
+
+GitHub cannot run Three.js or JavaScript, so the visuals are animated SVGs (header, pipeline, layers). They load quickly and scale cleanly. Heavy 3D GIFs were deliberately not generated.
 
 <a id="value"></a>
-09 · Business Value and Analytical Use Cases
-What the dashboards display	What management could investigate further	What the data alone cannot establish
-Encounters by department, admission type, age group, and month	Staffing and bed planning around busy periods	Causes of seasonal change
-Average length of stay by department	Why some departments have longer average stays	Clinical quality or patient outcomes
-Revenue and bills by department	Which departments contribute more revenue	Profitability, because operating costs are not shown
-Payment status by department	Where payments are outstanding	Reasons for non-payment
-Satisfaction versus bill	Whether higher-bill departments show different satisfaction levels	Causation
+## Business Value and Analytical Use Cases
 
+| What the dashboards display | What management could investigate further | Not supported by this data alone |
+|---|---|---|
+| Encounters by department, admission type, age group and month | Staffing and bed planning around busy periods | Causes of seasonal change |
+| Average length of stay by department | Why oncology and neurology stays are longer | Clinical quality or outcomes |
+| Revenue and bills by department | Which departments drive revenue | Profitability (costs are not shown) |
+| Payment status by department | Where payments are outstanding | Reasons for non-payment |
+| Satisfaction vs bill | Whether high-cost departments rate lower | Causation |
 
 <a id="learning"></a>
-10 · Challenges and Learning Outcomes
-This project provides practical experience in:
-- Designing four related dashboards with a shared header, KPI banner, and navigation.
-- Selecting chart types suited to comparisons, composition, and time-series questions.
-- Combining dual-axis, heatmap, treemap, and year-based area views.
-- Organizing multiple operational and financial questions into a guided dashboard experience.
-- Documenting analytical observations while distinguishing visible evidence from assumptions.
+## Challenges and Learning Outcomes
+
+- Designing four coherent dashboards with a shared header, KPI banner and navigation.
+- Choosing chart types suited to comparison, composition and time-series questions.
+- Combining dual-axis, heatmap, treemap and small-multiple views.
+- *Author to add specific challenges encountered.*
+
 <a id="skills"></a>
-11 · Skills Demonstrated
-- Tableau dashboard design
-- Data visualization and visual analytics
-- KPI presentation
-- Calculated-field development (formulas to be documented from the workbook)
-- Interactive filtering and dashboard navigation
-- Dual-axis and time-series analysis
-- Heatmap, treemap, scatter plot, and stacked chart design
-- Data storytelling and healthcare operations analysis
+## Skills Demonstrated
+
+Tableau dashboard design, interactive filtering and navigation, KPI presentation, calculated fields, dual-axis and small-multiple charts, data storytelling, and healthcare operations analysis.
+
 <a id="limits"></a>
-12 · Limitations and Future Enhancements
-Current documented limitations
-- Currency and measurement units (revenue, bills, length of stay) are not labelled.
-- Month order in the Dashboard 03 revenue chart is not calendar order.
-- Dashboard 04's line chart is documented as using month numbers (0–13) rather than month names.
-- The department label “Nuerology” appears in the dashboard documentation.
-- Age groups are documented as sorting alphabetically, placing Under 18 last.
-- Readmission, insurance, and medication/lab metrics are not shown in the documented dashboards and are therefore not claimed here.
-- Dataset provenance, licence, row count, column count, and calculation formulas still need confirmation.
-Potential next improvements
-1. Add clear currency and unit labels to relevant charts and KPI cards.
-2. Correct chronological and categorical sort orders.
-3. Correct department spelling consistently in the source/workbook.
-4. Add richer tooltips and definitions for key measures.
-5. Add readmission analysis only if the data fields and methodology support it.
-6. Add a Tableau Public link if the workbook is published.
+## Limitations and Future Enhancements
+
+**Limitations**
+
+- Currency and units (revenue, bills, length of stay) are not labelled.
+- Month order in the revenue chart on Dashboard 03 is not calendar order.
+- Dashboard 04's line chart uses month numbers (0 to 13) instead of month names.
+- "Nuerology" spelling appears in department labels.
+- Age groups sort alphabetically (Under 18 last).
+- Readmission, insurance and medication/lab metrics are **not** shown, so they are not claimed.
+
+**Future enhancements:** add units and tooltips, fix sort orders, add a readmission analysis if the data supports it, and publish a live Tableau Public link.
+
 <a id="explore"></a>
-13 · How to Explore the Project
-The repository contains the source dataset, packaged Tableau workbook, and dashboard screenshot PDF.
-File	Purpose
-[Healthcare_Hospital_Raw_Dataset.xlsx](Healthcare_Hospital_Raw_Dataset.xlsx)	Excel source dataset
-[Hospital Performance & Healthcare Analytics Dashboard.twbx](Hospital%20Performance%20%26%20Healthcare%20Analytics%20Dashboard.twbx)	Packaged Tableau workbook
-[dashboard-screenshots.pdf](dashboard-screenshots.pdf)	Consolidated dashboard screenshots
+## How to Explore the Project
 
+```
+assets/
+  screenshots/   dashboard images
+  animations/    animated SVGs (header, pipeline)
+  visuals/       conceptual illustrations
+```
 
-To explore locally:
-1. Clone or download this repository.
-2. Open the .twbx packaged workbook in Tableau Desktop or a compatible Tableau application.
-3. If Tableau requests a data connection, locate the included Excel dataset and reconnect it.
-4. Open the Executive Overview dashboard first.
-5. Use the dashboard navigation and filters to explore the other dashboard views.
-git clone https://github.com/vinushinde2525-sys/Tableau_Dashboard_Hospital_Analytics.git
+Add a Tableau Public link or workbook file here once available.
+
 <a id="author"></a>
-14 · Author
-Vinayak Shinde
-- GitHub
-- LinkedIn
-- Portfolio
-<div align="center"><img src="assets/animations/footer-wave.svg" width="100%" alt="Animated teal and blue footer wave"/>From hospital records to clearer operational insights.
-Built with Tableau · Documented with GitHub
-</div>
+## Author
+
+**[Your Name]** · [LinkedIn](#) · [GitHub](#) · [Email](#)
+#   T a b l e a u _ D a s h b o a r d _ H o s p i t a l _ A n a l y t i c s 
+ 
+ 
